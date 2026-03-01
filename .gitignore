@@ -2,14 +2,5 @@
 **/.terraform/*
 *.tfstate
 *.tfstate.*
-*.tfvars
 .terraform.lock.hcl
 
-# Private Keys
-*.pem
-
-# Node
-node_modules/
-
-# Environment files
-.env
